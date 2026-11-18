@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crayola Autocomplete</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Schoolbell&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main>
+
+        <header>
+            <img src="crayola logo.png" alt="Crayola" class="logo">
+            <p>What color are you thinking of?</p>
+        </header>
+
+        <section class="search-section">
+
+            <input type="text" id="search"
+                   placeholder="Find a color..."
+                   autocomplete="off">
+
+            <section id="suggestions"></section>
+
+        </section>
+
+        <section class="selected-color">
+
+            <p id="hex-code"></p>
+
+            <button id="add-color" hidden>
+                + Add to palette
+            </button>
+
+            <p id="message"></p>
+
+        </section>
+
+        <section class="palette-section">
+
+            <section id="palette">
+
+                <button class="swatch"></button>
+                <button class="swatch"></button>
+                <button class="swatch"></button>
+                <button class="swatch"></button>
+                <button class="swatch"></button>
+                <button class="swatch"></button>
+                <button class="swatch"></button>
+                <button class="swatch"></button>
+
+            </section>
+
+            <h2>My little palette</h2>
+
+            <button id="clear-palette">
+                Clear palette
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

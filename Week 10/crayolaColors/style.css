@@ -1,0 +1,189 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: white;
+    color: #222222;
+    font-family: "Patrick Hand", cursive;
+    transition: background-color 0.3s;
+}
+
+main {
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    padding-top: 70px;
+    text-align: center;
+}
+
+
+
+.logo {
+    width: 250px;
+    max-width: 80%;
+}
+
+header p {
+    font-family: "Schoolbell", cursive;
+    font-size: 23px;
+    margin: 15px 0 30px;
+}
+
+
+
+.search-section {
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+#search {
+    width: 100%;
+    padding: 12px 20px;
+    font-family: "Patrick Hand", cursive;
+    font-size: 23px;
+    background-color: white;
+    color: #222222;
+    border: 2px solid #222222;
+    border-radius: 25px 22px 27px 20px;
+    outline: none;
+}
+
+#search:focus {
+    box-shadow: 3px 3px 0 #222222;
+}
+
+
+
+#suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 220px;
+    overflow-y: auto;
+    background-color: white;
+    border-radius: 10px;
+    text-align: left;
+    margin-top: 5px;
+}
+
+#suggestions:not(:empty) {
+    border: 2px solid #222222;
+}
+
+.suggestion {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 10px 15px;
+    background-color: white;
+    color: #222222;
+    border: none;
+    border-bottom: 1px dashed #cccccc;
+    font-family: "Patrick Hand", cursive;
+    font-size: 20px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.suggestion:hover {
+    background-color: #eeeeee;
+}
+
+.color-dot {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    border: 1px solid #222222;
+    border-radius: 50%;
+}
+
+
+.selected-color {
+    min-height: 100px;
+    padding-top: 10px;
+}
+
+#hex-code {
+    font-size: 20px;
+    margin: 5px 0 10px;
+}
+
+#add-color {
+    background-color: white;
+    color: #222222;
+    border: 1.5px solid #222222;
+    border-radius: 15px 12px 18px 10px;
+    padding: 5px 15px;
+    font-family: "Schoolbell", cursive;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#add-color:hover {
+    transform: rotate(-3deg);
+}
+
+#message {
+    font-size: 16px;
+    margin: 5px;
+}
+
+
+.palette-section {
+    margin: 10px auto 50px;
+}
+
+#palette {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    width: 280px;
+    max-width: 90%;
+    margin: auto;
+}
+
+.swatch {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: white;
+    border: 2px solid #222222;
+    border-radius: 3px 5px 2px 4px;
+    cursor: pointer;
+}
+
+.swatch:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.swatch:nth-child(odd) {
+    transform: rotate(-1deg);
+}
+
+.swatch:hover {
+    transform: scale(1.05);
+}
+
+.palette-section h2 {
+    font-family: "Schoolbell", cursive;
+    font-size: 26px;
+    font-weight: normal;
+    margin: 18px 0 8px;
+}
+
+#clear-palette {
+    background-color: transparent;
+    color: inherit;
+    border: none;
+    font-family: "Patrick Hand", cursive;
+    font-size: 16px;
+    text-decoration: underline;
+    cursor: pointer;
+}
