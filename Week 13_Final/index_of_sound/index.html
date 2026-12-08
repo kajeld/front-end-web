@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>index of sound.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script defer src="https://unpkg.com/colorthief@3.5.0/dist/umd/color-thief.global.js"></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+
+    <section id="loading" class="loading">
+
+        <div class="loading-top">
+            <span>index of sound.</span>
+            <span>est. 2026</span>
+        </div>
+
+        <div class="loading-center">
+
+            <p>loading the index</p>
+
+            <div class="loading-grid">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </div>
+
+        <div class="loading-bottom">
+            <span>arranging sound by color</span>
+            <span>00 / index</span>
+        </div>
+
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+
+    <div id="site" hidden>
+
+        <header class="site-header">
+
+            <a class="wordmark" href="#discovery">
+                index of sound.
+            </a>
+
+            <nav>
+                <a id="discovery-link" class="active" href="#discovery">
+                    discovery index
+                </a>
+
+                <a id="personal-link" href="#personal">
+                    your index
+                </a>
+            </nav>
+
+        </header>
+
+
+        <main>
+
+            <!-- DISCOVERY INDEX -->
+
+            <section id="discovery" class="index-page">
+
+                <p class="discovery-description">
+                    A collection of sounds,<br>
+                    arranged by color.
+                </p>
+
+                <div id="discovery-spectrum" class="spectrum"></div>
+
+                <div id="discovery-numbers" class="index-numbers" hidden>
+                    <span>001</span>
+                    <span id="discovery-total"></span>
+                </div>
+
+                <p id="discovery-status" class="status"></p>
+
+            </section>
+
+
+            <!-- YOUR INDEX -->
+
+            <section id="personal" class="index-page personal-page" hidden>
+
+                <p id="personal-count" class="personal-count"></p>
+
+                <div class="personal-heading">
+
+                    <h1>your<br>index</h1>
+
+                    <p>
+                        A personal archive of<br>
+                        the music you've discovered<br>
+                        and saved.
+                    </p>
+
+                </div>
+
+
+                <div class="personal-layout">
+
+                    <div class="personal-collection">
+
+                        <div id="personal-spectrum" class="spectrum"></div>
+
+                        <div id="personal-numbers" class="index-numbers" hidden>
+                            <span>001</span>
+                            <span id="personal-total"></span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- SEARCH AREA -->
+
+                    <div class="search-column">
+
+                        <form id="search-form" class="search-form">
+
+                            <input
+                                id="search-input"
+                                type="search"
+                                placeholder="search for a song or artist"
+                                aria-label="Search for a song or artist"
+                                required
+                                autocomplete="off"
+                            >
+
+                            <button id="search-button" type="submit" aria-label="Search">
+
+                                <svg viewBox="0 0 24 24" width="21" height="21"
+                                     fill="none" stroke="currentColor" stroke-width="1.5">
+
+                                    <circle cx="10" cy="10" r="6.5"/>
+                                    <path d="m15 15 6 6"/>
+
+                                </svg>
+
+                            </button>
+
+                        </form>
+
+                        <p id="search-status" class="status"></p>
+
+                        <div id="search-results"></div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- EXPANDED RECORD VIEW -->
+
+            <section id="record" class="record" hidden>
+
+                <div class="record-top">
+
+                    <div>
+                        <div id="entry-number"></div>
+                        <div id="record-hex"></div>
+                    </div>
+
+                    <button id="close-record" class="text-button">
+                        close ×
+                    </button>
+
+                </div>
+
+
+                <div class="record-grid">
+
+                    <div class="cover-column">
+
+                        <img id="record-art" alt="Album artwork">
+
+                        <div class="player">
+
+                            <button id="play" aria-label="Play preview">▶</button>
+
+                            <span id="elapsed">00:00</span>
+
+                            <input
+                                id="seek"
+                                type="range"
+                                min="0"
+                                max="100"
+                                value="0"
+                                step="0.1"
+                                aria-label="Playback position"
+                            >
+
+                            <span id="preview-duration">--:--</span>
+
+                        </div>
+
+                        <p id="audio-status" class="audio-status"></p>
+
+                        <a id="store-link" class="store-link"
+                           target="_blank" rel="noopener noreferrer">
+                            view on iTunes ↗
+                        </a>
+
+                        <p id="attribution" class="attribution">
+                            preview provided courtesy of iTunes
+                        </p>
+
+                    </div>
+
+
+                    <h2 id="record-artist"></h2>
+
+
+                    <!-- RECORD INFORMATION -->
+
+                    <div class="metadata">
+
+                        <h3>record information</h3>
+
+                        <dl>
+
+                            <div>
+                                <dt>album:</dt>
+                                <dd id="record-album"></dd>
+                            </div>
+
+                            <div>
+                                <dt>track title:</dt>
+                                <dd id="record-title"></dd>
+                            </div>
+
+                            <div>
+                                <dt>track length:</dt>
+                                <dd id="record-length"></dd>
+                            </div>
+
+                            <div>
+                                <dt>release date:</dt>
+                                <dd id="record-date"></dd>
+                            </div>
+
+                            <div>
+                                <dt>explicit rating:</dt>
+                                <dd id="record-rating"></dd>
+                            </div>
+
+                        </dl>
+
+                    </div>
+
+                </div>
+
+                <div class="record-bottom"></div>
+
+                <audio id="audio" preload="none"></audio>
+
+            </section>
+
+        </main>
+
+
+        <!-- HOVER CARD -->
+
+        <div id="hover-card" class="hover-card" hidden>
+
+            <span id="hover-pointer" class="hover-pointer"></span>
+
+            <div class="hover-meta">
+                <span id="hover-number"></span>
+                <span id="hover-hex"></span>
+            </div>
+
+            <img id="hover-art" alt="Album artwork">
+
+            <div id="hover-title" class="hover-title"></div>
+
+            <div id="hover-artist" class="hover-artist"></div>
+
+            <button id="open-record" class="open-record">
+                open record <span>→</span>
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NYC / 311 Data</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <div class="system-name">NYC<span>®</span></div>
+
+        <div class="system-info">
+            <span>DATA SOURCE &nbsp; 311</span>
+            <span>LOCATION &nbsp; NEW YORK</span>
+            <span>STATUS &nbsp; LIVE DATA</span>
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- TOP STATISTICS -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-label">
+                    TOTAL REQUESTS
+                    <span>01</span>
+                </div>
+
+                <p class="stat-number" id="total-requests">—</p>
+                <p class="stat-detail">Across all five boroughs</p>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-label">
+                    BUSIEST BOROUGH
+                    <span>02</span>
+                </div>
+
+                <p class="stat-number stat-text" id="top-borough">—</p>
+                <p class="stat-detail">Most reported requests</p>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-label">
+                    TOP REPORTED ISSUE
+                    <span>03</span>
+                </div>
+
+                <p class="stat-number stat-text" id="top-issue">—</p>
+                <p class="stat-detail">In selected borough</p>
+            </div>
+
+
+            <div class="stat-card dark-card">
+                <div class="stat-label">
+                    TIME FRAME
+                    <span>04</span>
+                </div>
+
+                <p class="stat-number">30 DAYS</p>
+                <p class="stat-detail">Rolling data period</p>
+            </div>
+
+        </section>
+
+
+        <!-- MAIN VISUALIZATIONS -->
+
+        <section class="visual-grid">
+
+            <div class="main-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="small-label">CITYWIDE COMPARISON</p>
+                        <h1>New York<br>in numbers.</h1>
+                    </div>
+
+                    <p class="axis-label">Y: REQUESTS<br>X: BOROUGH</p>
+                </div>
+
+                <div id="borough-chart" class="chart">
+                    Loading data...
+                </div>
+
+            </div>
+
+
+            <div class="side-panel">
+
+                <p class="small-label">BOROUGH EXPLORER</p>
+
+                <h2>Look closer.</h2>
+
+                <p class="side-description">
+                    Select a borough to see what people are reporting.
+                </p>
+
+                <div id="borough-buttons" class="borough-buttons">
+
+                    <button class="borough-button active"
+                        data-borough="BROOKLYN">Brooklyn</button>
+
+                    <button class="borough-button"
+                        data-borough="MANHATTAN">Manhattan</button>
+
+                    <button class="borough-button"
+                        data-borough="QUEENS">Queens</button>
+
+                    <button class="borough-button"
+                        data-borough="BRONX">The Bronx</button>
+
+                    <button class="borough-button"
+                        data-borough="STATEN ISLAND">Staten Island</button>
+
+                </div>
+
+                <div class="selected-info">
+                    <p class="small-label">CURRENT SELECTION</p>
+                    <h3 id="selected-borough">Brooklyn</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TOP ISSUES -->
+
+        <section class="issues-panel">
+
+            <div class="issues-heading">
+                <div>
+                    <p class="small-label">MOST FREQUENT REPORTS</p>
+                    <h2>What's being reported?</h2>
+                </div>
+
+                <p class="axis-label">TOP 5 ISSUES</p>
+            </div>
+
+            <div id="issue-chart" class="chart">
+                Loading data...
+            </div>
+
+        </section>
+
+
+        <!-- SOURCE -->
+
+        <footer>
+            <span>NYC / 311 SERVICE REQUESTS</span>
+
+            <a href="https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9"
+               target="_blank">
+                DATA SOURCE: NYC OPEN DATA ↗
+            </a>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

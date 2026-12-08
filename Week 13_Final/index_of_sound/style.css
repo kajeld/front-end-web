@@ -1,0 +1,658 @@
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #f8f8f5;
+    color: #202020;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+}
+
+button, input {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+}
+
+
+/* LOADING SCREEN */
+
+.loading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f8f8f5;
+    z-index: 10;
+    padding: 32px 4.5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.loading-top, .loading-bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.loading-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.loading-center p {
+    margin-bottom: 24px;
+}
+
+.loading-grid {
+    display: grid;
+    grid-template-columns: 33px 33px 33px;
+    gap: 7px;
+    justify-content: center;
+}
+
+.loading-grid span {
+    width: 33px;
+    height: 33px;
+    background-color: #9b9a62;
+    transition: background-color 0.4s;
+}
+
+
+/* HEADER AND NAVIGATION */
+
+.site-header {
+    margin: 0 4.5%;
+    padding: 30px 0 15px;
+    border-bottom: 1px solid #aaaaaa;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.wordmark {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: -1.5px;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 45px;
+}
+
+nav a {
+    font-size: 14px;
+    color: #777777;
+    text-decoration: none;
+}
+
+nav a.active {
+    color: #202020;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+
+/* DISCOVERY INDEX */
+
+.index-page {
+    padding-left: 4.5%;
+    padding-right: 4.5%;
+}
+
+.discovery-description {
+    margin-top: 36px;
+    margin-bottom: 42px;
+    text-align: right;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.spectrum {
+    display: flex;
+    width: 100%;
+    height: 21vw;
+    min-height: 120px;
+    max-height: 290px;
+}
+
+.swatch {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+}
+
+.swatch.unavailable {
+    background: repeating-linear-gradient(
+        135deg,
+        #d8d8d4 0 4px,
+        #ebebe7 4px 8px
+    );
+}
+
+.swatch:focus-visible {
+    outline-offset: -3px;
+    z-index: 1;
+}
+
+.index-numbers {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 11px;
+    font-family: monospace;
+    font-size: 11px;
+    color: #777777;
+}
+
+.status {
+    font-family: monospace;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #777777;
+    margin: 12px 0;
+}
+
+.status:empty {
+    display: none;
+}
+
+.text-button {
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: monospace;
+    font-size: 12px;
+}
+
+
+/* HOVER CARD */
+
+.hover-card {
+    position: fixed;
+    z-index: 4;
+    width: 238px;
+    padding: 13px;
+    border: 1px solid #555555;
+    background-color: #f8f8f5;
+    color: #202020;
+}
+
+.hover-pointer {
+    position: absolute;
+    top: -7px;
+    width: 12px;
+    height: 12px;
+    background-color: #f8f8f5;
+    border-left: 1px solid #555555;
+    border-top: 1px solid #555555;
+    transform: rotate(45deg);
+}
+
+.hover-card.above .hover-pointer {
+    top: auto;
+    bottom: -7px;
+    transform: rotate(225deg);
+}
+
+.hover-meta {
+    display: flex;
+    justify-content: space-between;
+    font-family: monospace;
+    font-size: 10px;
+    margin-bottom: 10px;
+}
+
+.hover-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.hover-title {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.25;
+}
+
+.hover-artist {
+    margin-top: 4px;
+    font-family: monospace;
+    font-size: 11px;
+}
+
+.open-record {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 15px;
+    padding: 11px 0 0;
+    border: none;
+    border-top: 1px solid #aaaaaa;
+    background: none;
+    font-family: monospace;
+    font-size: 11px;
+}
+
+.open-record span {
+    font-size: 17px;
+}
+
+
+/* EXPANDED RECORD VIEW */
+
+.record {
+    margin-top: 30px;
+    padding: 32px 4.5% 30px;
+    min-height: 510px;
+    background-color: #e5e5df;
+}
+
+.record-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-family: monospace;
+    font-size: 11px;
+    line-height: 1.65;
+}
+
+.record-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 24px;
+    row-gap: 32px;
+}
+
+.cover-column {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+}
+
+.cover-column img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+#record-artist {
+    grid-column: 3;
+    grid-row: 1;
+    margin: 0;
+    text-align: right;
+    font-size: 5.2vw;
+    font-weight: bold;
+    letter-spacing: -2px;
+    line-height: 1;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+
+/* AUDIO PLAYER */
+
+.player {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 10px;
+    font-family: monospace;
+    font-size: 10px;
+}
+
+.player button {
+    background: none;
+    border: none;
+    padding: 2px 0;
+    font-size: 16px;
+}
+
+.player input {
+    flex: 1;
+    min-width: 0;
+    height: 13px;
+    accent-color: currentColor;
+}
+
+.player button:disabled,
+.player input:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.audio-status {
+    font-family: monospace;
+    font-size: 10px;
+    line-height: 1.4;
+    margin: 6px 0;
+}
+
+.audio-status:empty {
+    display: none;
+}
+
+.store-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-family: monospace;
+    font-size: 10px;
+    text-underline-offset: 3px;
+}
+
+.attribution {
+    font-family: monospace;
+    font-size: 10px;
+    margin: 5px 0;
+}
+
+
+/* RECORD INFORMATION */
+
+.metadata {
+    grid-column: 1 / 3;
+    grid-row: 2;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.metadata h3 {
+    font-size: 12px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.metadata dl {
+    margin: 0;
+}
+
+.metadata dl div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 8px 0;
+    border-bottom: 1px dotted currentColor;
+}
+
+.metadata dt, .metadata dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.record-bottom {
+    margin-top: 32px;
+    border-bottom: 1px solid currentColor;
+    opacity: 0.5;
+}
+
+
+/* YOUR INDEX */
+
+.personal-page {
+    padding-top: 34px;
+}
+
+.personal-count {
+    font-family: monospace;
+    font-size: 11px;
+    min-height: 14px;
+    margin: 0 0 24px;
+}
+
+.personal-heading {
+    display: flex;
+    gap: 6%;
+    align-items: flex-start;
+}
+
+.personal-heading h1 {
+    font-size: 6vw;
+    font-weight: normal;
+    line-height: 0.92;
+    letter-spacing: -4px;
+    margin: 0;
+}
+
+.personal-heading p {
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.45;
+    margin-top: 5px;
+}
+
+.personal-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8%;
+    margin-top: 55px;
+}
+
+.personal-collection .spectrum {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    flex-wrap: wrap;
+}
+
+.personal-collection .swatch {
+    flex: none;
+    width: 10%;
+    max-width: 42px;
+    height: 10vw;
+    min-height: 82px;
+    max-height: 144px;
+}
+
+
+/* SEARCH BAR AND RESULTS */
+
+.search-form {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #202020;
+    padding-bottom: 8px;
+    margin-top: 25px;
+}
+
+.search-form input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    background: none;
+    font-family: monospace;
+    font-size: 12px;
+}
+
+.search-form button {
+    border: none;
+    background: none;
+    padding: 0;
+}
+
+#search-results {
+    margin-top: 16px;
+}
+
+.search-result {
+    display: grid;
+    grid-template-columns: 46px 1fr auto;
+    gap: 12px;
+    align-items: center;
+    border-bottom: 1px dotted #aaaaaa;
+    padding: 10px 0;
+}
+
+.search-result img {
+    width: 46px;
+    height: 46px;
+    object-fit: cover;
+}
+
+.search-result p {
+    margin: 0 0 3px;
+}
+
+.search-result small {
+    font-family: monospace;
+    font-size: 10px;
+    line-height: 1.4;
+    color: #555555;
+}
+
+.search-result button {
+    border: none;
+    background: none;
+    font-family: monospace;
+    font-size: 11px;
+    padding: 5px;
+}
+
+.search-result a {
+    display: block;
+    font-family: monospace;
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+
+/* WHEN A RECORD IS OPEN */
+
+/* Hide the extra content above the expanded record. */
+
+body.record-open .discovery-description,
+body.record-open .personal-heading,
+body.record-open .personal-count,
+body.record-open .search-column {
+    display: none;
+}
+
+body.record-open .index-page {
+    padding-top: 30px;
+}
+
+body.record-open .personal-layout {
+    display: block;
+    margin-top: 0;
+}
+
+body.record-open #discovery-spectrum {
+    height: 9vw;
+    min-height: 70px;
+    max-height: 128px;
+}
+
+body.record-open .personal-collection .swatch {
+    height: 9vw;
+    min-height: 70px;
+    max-height: 128px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 680px) {
+
+    .site-header {
+        padding-top: 22px;
+    }
+
+    .wordmark {
+        font-size: 19px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .discovery-description {
+        margin-top: 25px;
+        margin-bottom: 35px;
+    }
+
+    .spectrum {
+        height: 150px;
+        overflow-x: auto;
+    }
+
+    #discovery-spectrum .swatch {
+        flex: 1 0 16px;
+    }
+
+    .personal-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 32px;
+    }
+
+    .personal-heading h1 {
+        font-size: 48px;
+        letter-spacing: -2px;
+    }
+
+    .record-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+        margin-top: 15px;
+    }
+
+    .cover-column {
+        grid-column: 1 / 3;
+        grid-row: 2;
+        max-width: 400px;
+        width: 100%;
+        justify-self: center;
+    }
+
+    #record-artist {
+        grid-column: 1 / 3;
+        grid-row: 1;
+        text-align: left;
+        font-size: 40px;
+    }
+
+    .metadata {
+        grid-column: 1 / 3;
+        grid-row: 3;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .loading-grid span {
+        transition: none;
+    }
+}
