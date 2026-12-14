@@ -1,0 +1,388 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="STATIC is WNYU's music magazine and program guide.">
+
+    <title>STATIC Magazine</title>
+
+    <link rel="preload"
+          href="assets/fonts/MaszynaAEG.ttf"
+          as="font"
+          type="font/ttf"
+          crossorigin>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body data-page="home">
+
+    <div class="site" id="site">
+
+
+        <!-- HEADER -->
+
+        <header class="site-header">
+
+            <a class="corner-brand"
+               href="#home"
+               aria-label="STATIC homepage">
+
+                <img class="brand-mark"
+                     src="assets/images/logo-mark-pink.svg"
+                     alt="">
+
+            </a>
+
+            <a class="brand"
+               href="#home"
+               aria-label="STATIC homepage">
+
+                <img class="brand-word"
+                     src="assets/images/wordmark.svg"
+                     alt="static magazine">
+
+                <img class="brand-mobile"
+                     src="assets/images/logo-full-pink.svg"
+                     alt="STATIC Magazine">
+
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="main-nav">
+
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </header>
+
+
+        <!-- CENTRAL NAVIGATION -->
+
+        <nav class="main-nav"
+             id="main-nav"
+             aria-label="Main navigation">
+
+            <a href="#articles"
+               class="nav-link"
+               data-label="articles">articles</a>
+
+            <a href="#archives"
+               class="nav-link"
+               data-label="archives">archives</a>
+
+            <a href="#about"
+               class="nav-link"
+               data-label="about">about</a>
+
+            <a href="https://wnyu.org/"
+               class="nav-link"
+               data-label="wnyu">wnyu</a>
+
+        </nav>
+
+
+        <main id="main-content">
+
+
+            <!-- HOMEPAGE -->
+
+            <section id="home"
+                     class="page home-page">
+
+                <h1 class="visually-hidden">
+                    STATIC Magazine — a crack in the noise.
+                </h1>
+
+
+                <!-- LIVE TEXT TAGLINE -->
+
+                <div class="tagline" aria-hidden="true">
+
+                    <div class="tagline-desktop">
+
+                        <span>a crack</span>
+                        <span>in the</span>
+                        <span>noise.</span>
+
+                    </div>
+
+                    <div class="tagline-mobile">
+
+                        <span>a</span>
+                        <span>crack</span>
+                        <span>in</span>
+                        <span>the</span>
+                        <span>noise.</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTTOM LEFT ALLIGATOR -->
+
+                <a class="home-logo"
+                   href="#about"
+                   aria-label="About STATIC">
+
+                    <img src="assets/images/logo-mark-pink.svg"
+                         alt="">
+
+                </a>
+
+
+                <!-- MOBILE SWIPE -->
+
+                <button class="reveal-toggle"
+                        type="button"
+                        aria-pressed="false"
+                        aria-label="Reveal the tagline">
+
+                    swipe ↔
+
+                </button>
+
+            </section>
+
+
+            <!-- ARTICLES PAGE -->
+
+            <section id="articles"
+                     class="page articles-page"
+                     hidden>
+
+
+                <!-- LEFT SIDE: ARTICLE GRID -->
+
+                <div class="article-index">
+
+                    <h1 class="visually-hidden">Articles</h1>
+
+                    <p id="article-status"
+                       role="status"></p>
+
+                    <div class="article-grid"
+                         id="article-grid">
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE: ARTICLE READING PANEL -->
+
+                <!-- Hidden until an article is selected -->
+
+                <article class="article-reader"
+                         id="article-reader"
+                         aria-labelledby="article-title"
+                         hidden>
+
+
+                    <div class="reader-toolbar">
+
+                        <button class="close-article"
+                                id="close-article"
+                                type="button"
+                                aria-label="Close article">
+
+                            ×
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="reader-content">
+
+                        <img id="article-image"
+                             class="article-image"
+                             alt="">
+
+                        <div class="article-heading">
+
+                            <h2 id="article-title"></h2>
+
+                            <p id="article-author"></p>
+
+                        </div>
+
+                        <div class="article-body"
+                             id="article-body">
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- ABOUT PAGE -->
+
+            <section id="about"
+                     class="page about-page"
+                     hidden>
+
+                <div class="about-left">
+
+                    <h1>about</h1>
+
+
+                    <!-- ENTIRE LOGO LINKS TO HOMEPAGE -->
+
+                    <a class="about-home-link"
+                       href="#home"
+                       aria-label="Return to STATIC homepage">
+
+                        <img class="about-logo"
+                             src="assets/images/logo-full-pink.svg"
+                             alt="STATIC Magazine">
+
+                    </a>
+
+
+                    <p class="about-intro">
+
+                        STATIC is WNYU’s music magazine
+                        and program guide.
+
+                    </p>
+
+                    <div class="about-history">
+
+                        <p>
+                            Since the 1980s, the magazine has
+                            taken many forms, including in-depth
+                            info about our on-air programs,
+                            interviews with artists, concert
+                            &amp; album reviews, and cartoons.
+                        </p>
+
+                        <p>
+                            In 2023, we decided to bring STATIC
+                            online for the first time. Explore
+                            our site to find music reviews,
+                            concert previews, interviews,
+                            photos, and archived editions
+                            of STATIC.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-right">
+
+                    <div class="contact-block">
+
+                        <p>send us physical mail at:</p>
+
+                        <address>
+
+                            Music Director – WNYU RADIO<br>
+
+                            5-11 University Place<br>
+
+                            New York, NY 10003
+
+                        </address>
+
+                    </div>
+
+                    <div class="contact-block">
+
+                        <p>or email us at:</p>
+
+                        <a href="mailto:staticmag@wnyu.org">
+                            staticmag@wnyu.org
+                        </a>
+
+                        <br>
+
+                        <a href="mailto:music@wnyu.org">
+                            music@wnyu.org
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ARCHIVES PAGE -->
+
+            <section id="archives"
+                     class="page archives-page"
+                     hidden>
+
+                <div class="archives-left">
+
+                    <h1>archives</h1>
+
+                </div>
+
+                <div class="archives-right">
+
+                    <h2>past issues</h2>
+
+                    <p>
+                        Archived editions will appear here.
+                    </p>
+
+                    <a href="#articles">
+                        explore articles →
+                    </a>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- SOCIAL LINKS -->
+
+        <footer class="social-links">
+
+            <a href="https://www.instagram.com/staticwnyu/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                (instagram)
+
+            </a>
+
+            <a href="https://x.com/staticwnyu"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                (twitter)
+
+            </a>
+
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

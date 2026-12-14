@@ -1,0 +1,75 @@
+
+[
+    {
+        "id": "1",
+        "title": "Nussy Andrews: Interview",
+        "author": "Allie Converse",
+        "image": "article-1.png",
+        "alt": "Performer singing into a microphone",
+        "body": [
+            "When I first saw Nussy Andrews playing with her band at The Slipper Room, it was as if I had stumbled into an intimate gathering of friends and family. It was the type of party a romantic might imagine waiting behind every tucked-away door in this city. From the playful improvisations of her five-piece band to her deeply personal lyrics, everything about the experience emanated the warmth and talent of an artist truly devoted to her form. After the show ended, we talked and I instantly knew I had to get her back into the studio to decipher the work she’s created. This interview occurred about one  month later, after she recorded a live set for WNYU’s flagship New Afternoon Show.",
+            "<strong>You recently released High Self Esteem, which is very similar genre-wise to your other records, but has a much grander range of instruments and production. What inspired you to add more beyond piano and vocals, was it a natural evolution or specific to the album?</strong>",
+            "I’ve always wanted to do orchestral stuff. My favorite genre has always been chamber pop, like Harry Nilsson, Kate Bush, and things like that. I also always wanted to have a lot at my disposal. I think I kept it small on my last few albums because I didn’t have access, but when I got the opportunity I was like “I have to do this”. Though I do think it worked into the theme of the album. There was a way I could’ve included as many instruments as I wanted and still be sparing and intentional, but I tried to be almost ostentatious and gaudy with the arrangement because a lot of the album is about enlarging yourself and trying to be more of yourself. It was almost like a leitmotif having just a pile of instruments coming at you.",
+            "I think that interpretation of the instrumentation first clicked for me on “More? Oh Lord.”",
+            "Yeah, that song is probably the thesis of the record to me."
+        ]
+    
+    },
+    {
+        "id": "2",
+        "title":  "TRACKADEMIA: “Michigan” – Isobel",
+        "author":  "Abigail Edwards",
+        "image": "article-2.jpeg",
+        "alt": "Trackademia collage artwork",
+        "body": [
+          "Back in June, Racing Mount Pleasant played a show in Denver with an opener named Isobel. I knew one of her songs, “undercover”, but she had barely five songs released, and I wasn’t too sure what to expect. Isobel took the stage solo, just her and a microphone, accompanied by a blend of acoustic and electronic tracks. The first thing I noticed about the performance was the theatricality, and the second was the depth of Isobel’s storytelling.",
+            "When Isobel performed in Denver, she was months away from announcing its release, but many of the tracks she played that night would later be released as singles, and then on her debut album Scarlet. One particular track caught my attention more than the others; a song called “Michigan”, the track that closed out both the show and Isobel’s album.",
+            "A near-7-minute ode to the singer’s home state, the track draws an image of a frigid lake in a frozen forest. Isobel’s breathy, theatrical style of singing along with her rich imagery makes “Michigan” feel confessional and nostalgic. The whimsical acoustic track features underlying synths and spoken dialogue in English and Mandarin Chinese and is completed by Isobel’s emotionally charged voice. Isobel perfectly encapsulates the complexities of growing up and the connections we form with our environment: “It happened so slightly, no, nothing comes all at once/ A flame burst inside me, in the woods where it all began”. It seems fitting that months after her show, I would finally hear “Michigan” again while stuck in my own hometown. Growing up in the mountains of Colorado, the snowy peaks have been an ever-present source of joy in my life, and I always look forward to returning to them when I’m home.",
+            "“Michigan” does not lose any of its original charm in the recording, and its icy, twinkling production, accompanied by Isobel’s rich storytelling, paints a deeply relatable yet personal tale of nostalgia. Isobel’s breathy vocal style is perfect on the track, encapsulating the confessional nature of “Michigan” and carrying Isobel’s personality and style beyond her live performances. “Michigan” captures the youthful wonder that comes with growing up and how our environment shapes us. Nothing can stay the same forever, and Isobel invites us to bear witness to this very fact with her own coming of age story."
+        ]
+    },
+    {
+        "id": "3",
+        "title": "STATIC's Top 50 Albums of the Year",
+        "author": "Author",
+        "image": "article-3.jpeg",
+        "alt": "STATIC's Top 50 Albums of the Year graphic",
+        "body": [
+            "First paragraph of the article.",
+            "Second paragraph of the article."
+        ]
+    },
+    {
+        "id": "4",
+        "title": "Title",
+        "author": "Author",
+        "image": "article-4.jpeg",
+        "alt": "Song of Myself artwork in pink and blue",
+        "body": [
+            "First paragraph of the article.",
+            "Second paragraph of the article."
+        ]
+    },
+    {
+        "id": "5",
+        "title": "Title",
+        "author": "Author",
+        "image": "article-5.png",
+        "alt": "Black and white textured artwork",
+        "body": [
+            "First paragraph of the article.",
+            "Second paragraph of the article."
+        ]
+    },
+    {
+        "id": "6",
+        "title": "Title",
+        "author": "Author",
+        "image": "article-6.png",
+        "alt": "Black and white photograph of musicians performing",
+        "body": [
+            "First paragraph of the article.",
+            "Second paragraph of the article."
+        ]
+    }
+]
